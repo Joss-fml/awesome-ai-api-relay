@@ -87,6 +87,18 @@ Services are listed **alphabetically**. Listing does **not** imply endorsement. 
 
 ---
 
+### Kunavo
+
+| Field | Details |
+|-------|---------|
+| **Website** | [kunavo.com](https://kunavo.com/) |
+| **Models** | Multiple text and media models; see the [current catalog and pricing](https://kunavo.com/pricing) |
+| **Payment** | Prepaid usage credits; see the website for currently available payment options |
+| **API Compatibility** | OpenAI-compatible API; [public documentation](https://kunavo.com/docs) |
+| **Notable Features** | Grouped API keys and per-key usage records |
+
+---
+
 ### Ofox.ai
 
 | Field | Details |
@@ -320,6 +332,7 @@ AI API 中转服务作为你的应用与上游 AI 提供商（OpenAI、Anthropic
 | **API2D** | api2d.com | GPT 系列 | 人民币（支付宝/微信） | OpenAI 兼容 | 老牌中转，稳定可靠 |
 | **CloseAI** | closeai-asia.com | GPT 系列 | 人民币（支付宝/微信） | OpenAI 兼容 | 企业级，GPT 为主 |
 | **DMXAPI** | dmxapi.cn | 多模型聚合 | 人民币 / 额度 | OpenAI 兼容 | 多上游聚合，社区常见 |
+| **Kunavo** | [kunavo.com](https://kunavo.com/) | 多种文本及媒体模型，见官网当前目录 | 预付按量计费，支付选项见官网 | OpenAI 兼容 | 分组密钥与逐密钥用量记录 |
 | **Ofox.ai** | ofox.ai | 多模型 | 见官网 | OpenAI 兼容 | 新兴平台，持续扩展 |
 | **OpenRouter** | openrouter.ai | 数百款模型 | 额度（国际卡/加密货币） | OpenAI 兼容 | 国际聚合器，按模型透明计价 |
 | **SiliconFlow 硅基流动** | siliconflow.cn | 开源 / 多模态模型 | 人民币 / 额度 | OpenAI 兼容 | 专注开源模型托管，公司运营 |
