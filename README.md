@@ -63,6 +63,18 @@ Services are listed **alphabetically**. Listing does **not** imply endorsement. 
 
 ---
 
+### Beiluo API (北洛API)
+
+| Field | Details |
+|-------|---------|
+| **Website** | [beiluoxi.xyz](https://beiluoxi.xyz/) |
+| **Models** | GPT, Gemini, DeepSeek, and other families listed in the public pricing feed |
+| **Payment** | CNY-denominated usage pricing; see the site for payment options |
+| **API Compatibility** | OpenAI-compatible Chat Completions and Responses; Anthropic-compatible Messages (see [API documentation](https://beiluoxi.xyz/help/_full.html)) |
+| **Notable Features** | [Public JSON pricing](https://beiluoxi.xyz/api/provider/pricing) with separate input, output, and cache-read rates per model and group |
+
+---
+
 ### CloseAI
 
 | Field | Details |
@@ -318,6 +330,7 @@ AI API 中转服务作为你的应用与上游 AI 提供商（OpenAI、Anthropic
 |------|------|---------|---------|-----------|------|
 | **AiHubMix** | aihubmix.com | 多模型聚合 | 人民币 / 额度 | OpenAI 兼容 | 知名聚合平台，模型覆盖广 |
 | **API2D** | api2d.com | GPT 系列 | 人民币（支付宝/微信） | OpenAI 兼容 | 老牌中转，稳定可靠 |
+| **北洛API（Beiluo API）** | [beiluoxi.xyz](https://beiluoxi.xyz/) | GPT / Gemini / DeepSeek 等 | 人民币按量报价，支付方式见官网 | OpenAI + Anthropic 兼容（见文档） | 公开 JSON 分组报价 |
 | **CloseAI** | closeai-asia.com | GPT 系列 | 人民币（支付宝/微信） | OpenAI 兼容 | 企业级，GPT 为主 |
 | **DMXAPI** | dmxapi.cn | 多模型聚合 | 人民币 / 额度 | OpenAI 兼容 | 多上游聚合，社区常见 |
 | **Ofox.ai** | ofox.ai | 多模型 | 见官网 | OpenAI 兼容 | 新兴平台，持续扩展 |
