@@ -111,6 +111,18 @@ Services are listed **alphabetically**. Listing does **not** imply endorsement. 
 
 ---
 
+### ShopAIPro
+
+| Field | Details |
+|-------|---------|
+| **Website** | [shopaipro.tech](https://shopaipro.tech/en/codex-ai) |
+| **Models** | GPT models on Codex plans; availability varies by plan |
+| **Payment** | Prepaid credits or time-limited access; bank transfer / PayOS |
+| **API Compatibility** | OpenAI Responses API for Codex CLI |
+| **Notable Features** | Public [Codex CLI configuration guide](https://shopaipro.tech/en/docs/codex-cli) |
+
+---
+
 ### SiliconFlow
 
 | Field | Details |
@@ -322,6 +334,7 @@ AI API 中转服务作为你的应用与上游 AI 提供商（OpenAI、Anthropic
 | **DMXAPI** | dmxapi.cn | 多模型聚合 | 人民币 / 额度 | OpenAI 兼容 | 多上游聚合，社区常见 |
 | **Ofox.ai** | ofox.ai | 多模型 | 见官网 | OpenAI 兼容 | 新兴平台，持续扩展 |
 | **OpenRouter** | openrouter.ai | 数百款模型 | 额度（国际卡/加密货币） | OpenAI 兼容 | 国际聚合器，按模型透明计价 |
+| **ShopAIPro** | [shopaipro.tech](https://shopaipro.tech/en/codex-ai) | Codex 套餐支持 GPT 模型，具体以套餐为准 | 银行转账 / PayOS | OpenAI Responses API | 预付额度或限时套餐，提供公开配置指南 |
 | **SiliconFlow 硅基流动** | siliconflow.cn | 开源 / 多模态模型 | 人民币 / 额度 | OpenAI 兼容 | 专注开源模型托管，公司运营 |
 | **YAPI** | yapi.uk | Claude + GPT + DeepSeek + GLM + Kimi | 人民币（支付宝/微信） | OpenAI + Anthropic 双兼容 | 多模型聚合，同端点支持原生 Claude 格式，账单可追溯 |
 
