@@ -142,6 +142,18 @@ Services are listed **alphabetically**. Listing does **not** imply endorsement. 
 
 ---
 
+### YisamaAPI
+
+| Field | Details |
+|-------|---------|
+| **Website** | [api.yisama.asia](https://api.yisama.asia/) |
+| **Models** | GPT, Claude, Gemini, Grok, DeepSeek and others |
+| **Payment** | Prepaid credits; [rates](https://api.yisama.asia/pricing) vary by model and service group |
+| **API Compatibility** | OpenAI-compatible |
+| **Notable Features** | Text, image and video generation; US$1 in account credit at signup and daily check-ins |
+
+---
+
 ## How to Choose a Relay Service
 
 Picking a relay is mostly about risk management. Six practical criteria:
@@ -324,6 +336,7 @@ AI API 中转服务作为你的应用与上游 AI 提供商（OpenAI、Anthropic
 | **OpenRouter** | openrouter.ai | 数百款模型 | 额度（国际卡/加密货币） | OpenAI 兼容 | 国际聚合器，按模型透明计价 |
 | **SiliconFlow 硅基流动** | siliconflow.cn | 开源 / 多模态模型 | 人民币 / 额度 | OpenAI 兼容 | 专注开源模型托管，公司运营 |
 | **YAPI** | yapi.uk | Claude + GPT + DeepSeek + GLM + Kimi | 人民币（支付宝/微信） | OpenAI + Anthropic 双兼容 | 多模型聚合，同端点支持原生 Claude 格式，账单可追溯 |
+| **YisamaAPI** | api.yisama.asia | GPT + Claude + Gemini + Grok + DeepSeek 等 | 余额充值，按模型及分组计费 | OpenAI 兼容 | 支持文本、图像及视频生成，注册赠送 1 美元站内额度，支持每日签到 |
 
 ### 如何挑选中转服务（6 个硬指标）
 
