@@ -87,6 +87,18 @@ Services are listed **alphabetically**. Listing does **not** imply endorsement. 
 
 ---
 
+### Modelflare
+
+| Field | Details |
+|-------|---------|
+| **Website** | [modelflare.dev](https://modelflare.dev) |
+| **Models** | Multi-model aggregation: GPT, Claude, Gemini, Grok, DeepSeek, Kimi, Qwen and GLM text models, plus image and video models (86 model identifiers in the public pricing JSON, checked 2026-12-16) |
+| **Payment** | Prepaid credits (Stripe or other supported payment methods); pay-as-you-go or plans |
+| **API Compatibility** | OpenAI-compatible (`/v1/chat/completions`, `/v1/responses`) + Anthropic Messages + Gemini |
+| **Notable Features** | Hosted AI API gateway operated by Havenbyte LLC; one API key across providers; provider routing with ordered fallback to backup routes; per-request usage and cost records; public machine-readable pricing at [modelflare.dev/api/pricing](https://modelflare.dev/api/pricing) |
+
+---
+
 ### Ofox.ai
 
 | Field | Details |
@@ -320,6 +332,7 @@ AI API 中转服务作为你的应用与上游 AI 提供商（OpenAI、Anthropic
 | **API2D** | api2d.com | GPT 系列 | 人民币（支付宝/微信） | OpenAI 兼容 | 老牌中转，稳定可靠 |
 | **CloseAI** | closeai-asia.com | GPT 系列 | 人民币（支付宝/微信） | OpenAI 兼容 | 企业级，GPT 为主 |
 | **DMXAPI** | dmxapi.cn | 多模型聚合 | 人民币 / 额度 | OpenAI 兼容 | 多上游聚合，社区常见 |
+| **Modelflare** | modelflare.dev | GPT + Claude + Gemini + Grok + DeepSeek + Kimi + Qwen + GLM，另有图像和视频模型 | 预付额度（Stripe 或其他支持的支付方式）；按量计费或套餐 | OpenAI + Anthropic + Gemini 兼容 | 托管 AI API 网关，一个 API key 调用多家提供方；支持提供方路由与按顺序回退；逐笔用量与费用记录；公开机器可读价格 |
 | **Ofox.ai** | ofox.ai | 多模型 | 见官网 | OpenAI 兼容 | 新兴平台，持续扩展 |
 | **OpenRouter** | openrouter.ai | 数百款模型 | 额度（国际卡/加密货币） | OpenAI 兼容 | 国际聚合器，按模型透明计价 |
 | **SiliconFlow 硅基流动** | siliconflow.cn | 开源 / 多模态模型 | 人民币 / 额度 | OpenAI 兼容 | 专注开源模型托管，公司运营 |
