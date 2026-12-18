@@ -39,6 +39,18 @@ Services are listed **alphabetically**. Listing does **not** imply endorsement. 
 
 ## Platforms
 
+### ai-panel
+
+| Field | Details |
+|-------|---------|
+| **Website** | [ai.dtok.io](https://ai.dtok.io) (source: [github.com/ai-dashboad/ai-panel](https://github.com/ai-dashboad/ai-panel)) |
+| **Models** | Whatever models the operator connects from upstream providers (OpenAI, Anthropic, and other compatible upstreams) |
+| **Payment** | Self-hosted software; the operator sets prices with per-model, per-group, and per-customer multipliers and prepaid customer balances |
+| **API Compatibility** | OpenAI-compatible (`/v1/chat/completions`, `/v1/responses`) + Anthropic-compatible (`/v1/messages`), with cross-protocol conversion |
+| **Notable Features** | MIT-licensed self-hosted AI API gateway / token relay in Go (Kratos) and React; multi-upstream key pool with automatic failover; RPM/TPM rate limits; prepaid balance hold-and-settle billing; Docker deployment. Docs: [docs.ai.dtok.io](https://docs.ai.dtok.io) |
+
+---
+
 ### AiHubMix
 
 | Field | Details |
@@ -316,6 +328,7 @@ AI API 中转服务作为你的应用与上游 AI 提供商（OpenAI、Anthropic
 
 | 平台 | 网址 | 支持模型 | 支付方式 | API 兼容性 | 特点 |
 |------|------|---------|---------|-----------|------|
+| **ai-panel** | ai.dtok.io | 由部署者接入的上游模型（OpenAI、Anthropic 及其他兼容上游） | 自托管软件，由部署者按模型/分组/客户倍率定价并管理客户预付余额 | OpenAI + Anthropic 双兼容，支持跨协议转换 | MIT 协议的开源自托管 AI API 网关 / Token 中转站系统（Go + React），多上游密钥池与自动故障转移，RPM/TPM 限流，Docker 部署 |
 | **AiHubMix** | aihubmix.com | 多模型聚合 | 人民币 / 额度 | OpenAI 兼容 | 知名聚合平台，模型覆盖广 |
 | **API2D** | api2d.com | GPT 系列 | 人民币（支付宝/微信） | OpenAI 兼容 | 老牌中转，稳定可靠 |
 | **CloseAI** | closeai-asia.com | GPT 系列 | 人民币（支付宝/微信） | OpenAI 兼容 | 企业级，GPT 为主 |
