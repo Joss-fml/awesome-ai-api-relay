@@ -84,6 +84,16 @@ Services are listed **alphabetically**. Listing does **not** imply endorsement. 
 | **Payment** | CNY / credit-based |
 | **API Compatibility** | OpenAI-compatible |
 | **Notable Features** | Multi-provider aggregation; commonly referenced in Chinese developer communities |
+---
+### LanoX
+
+| Field | Details |
+|-------|---------|
+| **Website** | [lanox.ai](https://lanox.ai) |
+| **Models** | Multi-model aggregation (OpenAI GPT, Anthropic Claude, Google Gemini, DeepSeek, Grok, and others) |
+| **Payment** | Credit-based (credit card, Alipay, WeChat Pay, Apple Pay, Google Pay) |
+| **API Compatibility** | OpenAI-compatible (`/v1/chat/completions`, `/v1/responses`, `/v1/models`) |
+| **Notable Features** | Unified multi-model API gateway; public documentation; per-model pricing pages; client setup guides for Codex and Claude Code |
 
 ---
 
@@ -97,7 +107,9 @@ Services are listed **alphabetically**. Listing does **not** imply endorsement. 
 | **API Compatibility** | OpenAI-compatible |
 | **Notable Features** | Emerging platform; actively expanding model coverage |
 
+
 ---
+
 
 ### OpenRouter
 
@@ -320,6 +332,7 @@ AI API 中转服务作为你的应用与上游 AI 提供商（OpenAI、Anthropic
 | **API2D** | api2d.com | GPT 系列 | 人民币（支付宝/微信） | OpenAI 兼容 | 老牌中转，稳定可靠 |
 | **CloseAI** | closeai-asia.com | GPT 系列 | 人民币（支付宝/微信） | OpenAI 兼容 | 企业级，GPT 为主 |
 | **DMXAPI** | dmxapi.cn | 多模型聚合 | 人民币 / 额度 | OpenAI 兼容 | 多上游聚合，社区常见 |
+| **LanoX** | lanox.ai | 多模型聚合 | 额度（信用卡/支付宝/微信/Apple Pay/Google Pay） | OpenAI 兼容 | 统一多模型 API 网关，提供公开文档、按模型展示的价格页及 Codex/Claude Code 配置指南 |
 | **Ofox.ai** | ofox.ai | 多模型 | 见官网 | OpenAI 兼容 | 新兴平台，持续扩展 |
 | **OpenRouter** | openrouter.ai | 数百款模型 | 额度（国际卡/加密货币） | OpenAI 兼容 | 国际聚合器，按模型透明计价 |
 | **SiliconFlow 硅基流动** | siliconflow.cn | 开源 / 多模态模型 | 人民币 / 额度 | OpenAI 兼容 | 专注开源模型托管，公司运营 |
