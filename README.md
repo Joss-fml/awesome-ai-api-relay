@@ -98,6 +98,18 @@ Services are listed **alphabetically**. Listing does **not** imply endorsement. 
 | **Notable Features** | Emerging platform; actively expanding model coverage |
 
 ---
+### LanoX
+
+| Field | Details |
+|-------|---------|
+| **Website** | lanox.ai |
+| **Models** | Multi-model aggregation (OpenAI GPT, Anthropic Claude, Google Gemini, DeepSeek, Grok, and others) |
+| **Payment** | Credit-based (credit card, Alipay, WeChat Pay, Apple Pay, Google Pay) |
+| **API Compatibility** | OpenAI-compatible (`/v1/chat/completions`, `/v1/responses`, `/v1/models`) |
+| **Notable Features** | Unified multi-model API gateway; public documentation; per-model pricing pages; client setup guides for Codex and Claude Code |
+
+---
+
 
 ### OpenRouter
 
@@ -324,7 +336,7 @@ AI API 中转服务作为你的应用与上游 AI 提供商（OpenAI、Anthropic
 | **OpenRouter** | openrouter.ai | 数百款模型 | 额度（国际卡/加密货币） | OpenAI 兼容 | 国际聚合器，按模型透明计价 |
 | **SiliconFlow 硅基流动** | siliconflow.cn | 开源 / 多模态模型 | 人民币 / 额度 | OpenAI 兼容 | 专注开源模型托管，公司运营 |
 | **YAPI** | yapi.uk | Claude + GPT + DeepSeek + GLM + Kimi | 人民币（支付宝/微信） | OpenAI + Anthropic 双兼容 | 多模型聚合，同端点支持原生 Claude 格式，账单可追溯 |
-
+| **LanoX** | lanox.ai | 多模型聚合 | 额度（信用卡/支付宝/微信/Apple Pay/Google Pay） | OpenAI 兼容 | 统一多模型 API 网关，提供公开文档、按模型展示的价格页及 Codex/Claude Code 配置指南 |
 ### 如何挑选中转服务（6 个硬指标）
 
 1. **稳定性** — 经常宕机的站反而耽误事，优先选有口碑、有支持渠道的。
