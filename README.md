@@ -111,6 +111,18 @@ Services are listed **alphabetically**. Listing does **not** imply endorsement. 
 
 ---
 
+### SealedIn
+
+| Field | Details |
+|-------|---------|
+| **Website** | [sealedin.ai](https://sealedin.ai/) |
+| **Models** | DeepSeek, Qwen, GLM and Gemma variants, including uncensored models and abliterated routes |
+| **Payment** | Prepaid keys; USDC on Solana via x402 |
+| **API Compatibility** | OpenAI-compatible and Anthropic-compatible |
+| **Notable Features** | Privacy-focused inference gateway; no account or registration; free public MCP model and documentation discovery |
+
+---
+
 ### SiliconFlow
 
 | Field | Details |
