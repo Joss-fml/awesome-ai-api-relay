@@ -39,6 +39,18 @@ Services are listed **alphabetically**. Listing does **not** imply endorsement. 
 
 ## Platforms
 
+### Ace Data Cloud
+
+| Field | Details |
+|-------|---------|
+| **Website** | [platform.acedata.cloud](https://platform.acedata.cloud/) |
+| **Models** | GPT, Claude, Gemini, and other model families in the [catalog](https://platform.acedata.cloud/models) |
+| **Payment** | [Usage-based platform credits](https://docs.acedata.cloud/en/pricing/overview) |
+| **API Compatibility** | [OpenAI-compatible chat completions](https://docs.acedata.cloud/en/quickstart) |
+| **Notable Features** | Chat usage and cost records, with model-specific pricing in the platform catalog |
+
+---
+
 ### AiHubMix
 
 | Field | Details |
@@ -316,6 +328,7 @@ AI API 中转服务作为你的应用与上游 AI 提供商（OpenAI、Anthropic
 
 | 平台 | 网址 | 支持模型 | 支付方式 | API 兼容性 | 特点 |
 |------|------|---------|---------|-----------|------|
+| **Ace Data Cloud** | [platform.acedata.cloud](https://platform.acedata.cloud/) | GPT、Claude、Gemini 等 | 按量使用平台额度 | OpenAI 兼容 | 公开模型目录与按请求用量记录 |
 | **AiHubMix** | aihubmix.com | 多模型聚合 | 人民币 / 额度 | OpenAI 兼容 | 知名聚合平台，模型覆盖广 |
 | **API2D** | api2d.com | GPT 系列 | 人民币（支付宝/微信） | OpenAI 兼容 | 老牌中转，稳定可靠 |
 | **CloseAI** | closeai-asia.com | GPT 系列 | 人民币（支付宝/微信） | OpenAI 兼容 | 企业级，GPT 为主 |
