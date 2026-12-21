@@ -123,6 +123,18 @@ Services are listed **alphabetically**. Listing does **not** imply endorsement. 
 
 ---
 
+### Vooqi API (伍六七API)
+
+| Field | Details |
+|-------|---------|
+| **Website** | [vooqi.xyz](https://vooqi.xyz/) |
+| **Models** | Public catalog lists GPT, Claude, Gemini, DeepSeek and Grok; availability depends on the API key group ([model catalog](https://vooqi.xyz/model-plaza?embedded=1)) |
+| **Payment** | Prepaid, usage-based credits; the operator states that WeChat Pay, Alipay and USDT are accepted |
+| **API Compatibility** | Documented OpenAI-compatible Chat Completions and Responses, plus Anthropic Messages ([setup guide](https://vooqi.xyz/docs/guide.md)) |
+| **Notable Features** | API keys assigned to model and rate groups; [public pricing](https://vooqi.xyz/model-plaza?embedded=1) and [documentation](https://vooqi.xyz/docs/) |
+
+---
+
 ### YAPI
 
 | Field | Details |
@@ -323,6 +335,7 @@ AI API 中转服务作为你的应用与上游 AI 提供商（OpenAI、Anthropic
 | **Ofox.ai** | ofox.ai | 多模型 | 见官网 | OpenAI 兼容 | 新兴平台，持续扩展 |
 | **OpenRouter** | openrouter.ai | 数百款模型 | 额度（国际卡/加密货币） | OpenAI 兼容 | 国际聚合器，按模型透明计价 |
 | **SiliconFlow 硅基流动** | siliconflow.cn | 开源 / 多模态模型 | 人民币 / 额度 | OpenAI 兼容 | 专注开源模型托管，公司运营 |
+| **Vooqi API（伍六七API）** | [vooqi.xyz](https://vooqi.xyz/) | GPT、Claude、Gemini、DeepSeek、Grok；以密钥分组为准 | 预充值按量计费；微信、支付宝、USDT（运营者说明） | 文档列出 OpenAI Chat Completions / Responses 与 Anthropic Messages | 密钥分组管理；[公开价格](https://vooqi.xyz/model-plaza?embedded=1)及[文档](https://vooqi.xyz/docs/) |
 | **YAPI** | yapi.uk | Claude + GPT + DeepSeek + GLM + Kimi | 人民币（支付宝/微信） | OpenAI + Anthropic 双兼容 | 多模型聚合，同端点支持原生 Claude 格式，账单可追溯 |
 
 ### 如何挑选中转服务（6 个硬指标）
