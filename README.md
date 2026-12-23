@@ -111,6 +111,18 @@ Services are listed **alphabetically**. Listing does **not** imply endorsement. 
 
 ---
 
+### sendapi
+
+| Field | Details |
+|-------|---------|
+| **Website** | [sendapi.top](https://sendapi.top) |
+| **Models** | GPT (GPT-5.6 / GPT-6 series), Claude (Opus / Sonnet / Haiku / Fable), Gemini (Gemini 3.8 / Gemini 4 series) |
+| **Payment** | Real USD balance ($1 = $1); USDT top-up credited 1:1 (Arbitrum, BSC, Ethereum, TRON), no KYC; $0.10 free signup credit |
+| **API Compatibility** | OpenAI-compatible (`/v1/chat/completions`) + Anthropic-compatible (`/v1/messages`) |
+| **Notable Features** | 11 public groups with live pricing at [sendapi.top/model-plaza](https://sendapi.top/model-plaza); works with Claude Code, OpenAI SDK / Codex / Cline / Cursor, Gemini CLI and SillyTavern |
+
+---
+
 ### SiliconFlow
 
 | Field | Details |
