@@ -87,6 +87,18 @@ Services are listed **alphabetically**. Listing does **not** imply endorsement. 
 
 ---
 
+### I Code Easy (ICE)
+
+| Field | Details |
+|-------|---------|
+| **Website** | [icodeeasy.ai](https://icodeeasy.ai/) |
+| **Models** | GPT, Claude, Gemini |
+| **Payment** | Prepaid CNY |
+| **API Compatibility** | OpenAI Chat Completions, Anthropic Messages |
+| **Notable Features** | The dashboard shows usage and cost in CNY for each request. |
+
+---
+
 ### Ofox.ai
 
 | Field | Details |
