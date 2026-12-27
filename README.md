@@ -87,6 +87,18 @@ Services are listed **alphabetically**. Listing does **not** imply endorsement. 
 
 ---
 
+### MixAI
+
+| Field | Details |
+|-------|---------|
+| **Website** | [imixai.xyz](https://imixai.xyz/) |
+| **Models** | GPT, Claude and DeepSeek |
+| **Payment** | Usage-based credits, with [rates by model and group](https://imixai.xyz/pricing) |
+| **API Compatibility** | OpenAI Chat Completions and Anthropic Messages, depending on the model |
+| **Notable Features** | The [public catalog](https://imixai.xyz/api/pricing) maps model IDs to supported request formats. The [usage notice](https://imixai.xyz/api/notice) limits use to testing, integration, development and research. |
+
+---
+
 ### Ofox.ai
 
 | Field | Details |
@@ -320,6 +332,7 @@ AI API 中转服务作为你的应用与上游 AI 提供商（OpenAI、Anthropic
 | **API2D** | api2d.com | GPT 系列 | 人民币（支付宝/微信） | OpenAI 兼容 | 老牌中转，稳定可靠 |
 | **CloseAI** | closeai-asia.com | GPT 系列 | 人民币（支付宝/微信） | OpenAI 兼容 | 企业级，GPT 为主 |
 | **DMXAPI** | dmxapi.cn | 多模型聚合 | 人民币 / 额度 | OpenAI 兼容 | 多上游聚合，社区常见 |
+| **MixAI** | imixai.xyz | GPT、Claude、DeepSeek | 按量扣费，分组报价 | OpenAI / Anthropic（依模型而定） | 公开目录列出各模型的接口格式，限测试、联调、开发及学习研究用途 |
 | **Ofox.ai** | ofox.ai | 多模型 | 见官网 | OpenAI 兼容 | 新兴平台，持续扩展 |
 | **OpenRouter** | openrouter.ai | 数百款模型 | 额度（国际卡/加密货币） | OpenAI 兼容 | 国际聚合器，按模型透明计价 |
 | **SiliconFlow 硅基流动** | siliconflow.cn | 开源 / 多模态模型 | 人民币 / 额度 | OpenAI 兼容 | 专注开源模型托管，公司运营 |
