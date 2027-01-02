@@ -87,6 +87,18 @@ Services are listed **alphabetically**. Listing does **not** imply endorsement. 
 
 ---
 
+### Infron
+
+| Field | Details |
+|-------|---------|
+| **Website** | [infron.ai](https://infron.ai) |
+| **Models** | GPT-4o mini, Gemma 4 31B |
+| **Payment** | Usage-based credits |
+| **API Compatibility** | OpenAI-compatible (`/v1/chat/completions`) |
+| **Notable Features** | Set fallback preferences for your own provider keys and check charges by request ID |
+
+---
+
 ### Ofox.ai
 
 | Field | Details |
@@ -320,6 +332,7 @@ AI API 中转服务作为你的应用与上游 AI 提供商（OpenAI、Anthropic
 | **API2D** | api2d.com | GPT 系列 | 人民币（支付宝/微信） | OpenAI 兼容 | 老牌中转，稳定可靠 |
 | **CloseAI** | closeai-asia.com | GPT 系列 | 人民币（支付宝/微信） | OpenAI 兼容 | 企业级，GPT 为主 |
 | **DMXAPI** | dmxapi.cn | 多模型聚合 | 人民币 / 额度 | OpenAI 兼容 | 多上游聚合，社区常见 |
+| **Infron** | infron.ai | GPT-4o mini、Gemma 4 31B | 按用量扣除积分 | OpenAI 兼容 | 自带上游密钥时可设置回退策略，支持按请求 ID 查账 |
 | **Ofox.ai** | ofox.ai | 多模型 | 见官网 | OpenAI 兼容 | 新兴平台，持续扩展 |
 | **OpenRouter** | openrouter.ai | 数百款模型 | 额度（国际卡/加密货币） | OpenAI 兼容 | 国际聚合器，按模型透明计价 |
 | **SiliconFlow 硅基流动** | siliconflow.cn | 开源 / 多模态模型 | 人民币 / 额度 | OpenAI 兼容 | 专注开源模型托管，公司运营 |
